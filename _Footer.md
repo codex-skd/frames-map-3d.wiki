@@ -1,0 +1,1 @@
+Frames Map 3D is a port of [3D Maps](https://www.curseforge.com/minecraft/mc-mods/d-maps) by [rainbowtwister7777](https://www.curseforge.com/members/rainbowtwister7777/projects), made with the original author's explicit permission. Released under the MIT License. Not affiliated with or endorsed by the original author beyond that permission.
