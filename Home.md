@@ -11,7 +11,7 @@ Issues: <https://github.com/codex-skd/frames-map-3d/issues>
 
 | Minecraft | Loader | Frames Map 3D | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 1.0.11 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.12 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 
 NeoForge only. There is no Fabric build, and there is no version for any other Minecraft release.
 
