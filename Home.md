@@ -11,7 +11,7 @@ Issues: <https://github.com/codex-skd/frames-map-3d/issues>
 
 | Minecraft | Loader | Frames Map 3D | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.249 | 1.0.10 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.249 | 1.0.11 | `minecraft/1.21.1/neoforge-21.1.249/main` |
 
 NeoForge only. There is no Fabric build, and there is no version for any other Minecraft release.
 
@@ -32,3 +32,7 @@ No new items, blocks or entities: the mod registers nothing in the game registri
 - [Map Settings](Map-Settings) — the per-map options, the keybind and the rotate button.
 - [Compatibility](Compatibility) — Iris, multiplayer, dedicated servers, and what is not supported.
 - [Credits and License](Credits-and-License) — the port and its authorisation.
+
+---
+
+Frames Map 3D is a port of [3D Maps](https://www.curseforge.com/minecraft/mc-mods/d-maps) by [rainbowtwister7777](https://www.curseforge.com/members/rainbowtwister7777/projects), made with the original author's explicit permission. Released under the MIT License. Not affiliated with or endorsed by the original author beyond that permission.
