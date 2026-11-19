@@ -8,8 +8,8 @@ Frames Map 3D is released under the **MIT License**. The full text is in the `LI
 
 ## Credits
 
-- **3D Maps** by [rainbowtwister7777](https://www.curseforge.com/members/rainbowtwister7777/projects) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/d-maps)): Frames Map 3D is a port of it, from version 0.8.2 on Fabric to NeoForge 21.1.249 for Minecraft 1.21.1. It reuses the original's terrain capture, mesh generation and settings structure.
-- **Stalking Dragons**: the NeoForge port, from version 1.0.0 onwards.
+- **3D Maps** by [rainbowtwister7777](https://www.curseforge.com/members/rainbowtwister7777/projects) ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/d-maps)): Frames Map 3D is a port of it, from version 0.8.2 on Fabric to NeoForge, Forge and Fabric for Minecraft 1.21.1, 26.1.2, 26.2 and 26.3. It reuses the original's terrain capture, mesh generation and settings structure.
+- **Stalking Dragons**: the NeoForge, Forge and Fabric ports, from version 1.0.0 onwards.
 
 ## Fork authorisation
 

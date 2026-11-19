@@ -1,6 +1,6 @@
 # Configuration
 
-> Applies to Frames Map 3D 1.0.10 for Minecraft 1.21.1 (NeoForge).
+> Applies to every version of Frames Map 3D (all supported Minecraft versions and loaders).
 
 ## The config file
 
@@ -10,7 +10,7 @@ Everything on this page is stored in a plain properties file in your game direct
 <game-dir>/config/maps3d-client.properties
 ```
 
-Despite the name, this is **not** a NeoForge TOML config, and it is a client-side file. There is no server-side configuration: the server never reads it and the map data it produces is the same for everyone.
+Despite the name, this is **not** a TOML config, and it is a client-side file. There is no server-side configuration: the server never reads it and the map data it produces is the same for everyone.
 
 The file is written only when you change a setting for the first time, so a fresh install does not have it. It is saved atomically, so an interrupted write cannot corrupt it. A missing or unreadable value falls back to its default, and an unrecognised level-of-detail value is reported in the log and ignored.
 

@@ -1,14 +1,16 @@
 # Compatibility
 
-> Applies to Frames Map 3D 1.0.10 for Minecraft 1.21.1 (NeoForge).
+> Applies to every version of Frames Map 3D (all supported Minecraft versions and loaders).
 
 ## Loaders
 
 | Loader | Supported |
 | --- | --- |
-| NeoForge 21.1.249+ | Yes |
-| Fabric | No. The original was a Fabric mod; this port is NeoForge only. |
-| Forge | No. |
+| NeoForge (21.1.259+ on 1.21.1; 26.1.2.78+, 26.2.0.57+ and 26.3.0.26-beta+ on 26.x) | Yes |
+| Forge (52.1.21+ on 1.21.1; 64.1.4+, 65.1.4+ and 66.0.11+ on 26.1.2, 26.2 and 26.3) | Yes |
+| Fabric (Loader 0.19.5+ with Fabric API) | Yes |
+
+Supported Minecraft versions: 1.21.1, 26.1.2, 26.2 and 26.3. The original 3D Maps was a Fabric mod; this port is available for all three loaders.
 
 ## Client and server
 

@@ -11,9 +11,20 @@ Issues: <https://github.com/codex-skd/frames-map-3d/issues>
 
 | Minecraft | Loader | Frames Map 3D | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.259 | 1.0.12 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.16 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | Forge 52.1.21 | 0.0.0-beta.2 | `minecraft/1.21.1/forge-52.1.21/main` |
+| 1.21.1 | Fabric 0.19.5 | 0.0.0-beta.2 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 26.1.2 | NeoForge 26.1.2.78 | 0.0.0-beta.3 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
+| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.3 | `minecraft/26.1.2/forge-64.1.4/main` |
+| 26.1.2 | Fabric 0.19.5 | 0.0.0-beta.3 | `minecraft/26.1.2/fabric-0.19.5/main` |
+| 26.2 | NeoForge 26.2.0.57 | 0.0.0-beta.2 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 26.2 | Forge 65.1.4 | 0.0.0-beta.2 | `minecraft/26.2/forge-65.1.4/main` |
+| 26.2 | Fabric 0.19.5 | 0.0.0-beta.2 | `minecraft/26.2/fabric-0.19.5/main` |
+| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.2 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
+| 26.3 | Forge 66.0.11 | 0.0.0-beta.2 | `minecraft/26.3/forge-66.0.11/main` |
+| 26.3 | Fabric 0.19.5 | 0.0.0-beta.2 | `minecraft/26.3/fabric-0.19.5/main` |
 
-NeoForge only. There is no Fabric build, and there is no version for any other Minecraft release.
+Fabric, Forge and NeoForge are supported on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3. The features and settings are the same on every loader; Fabric also needs Fabric API. Versions marked `0.0.0-beta.x` are beta builds that compile but have not been tested in game yet.
 
 ## What it adds
 
@@ -24,6 +35,7 @@ No new items, blocks or entities: the mod registers nothing in the game registri
 - A per-map "start from Y" clip, to hide the deep layers of a map and show only the surface.
 - A level-of-detail setting that drops 3D detail with camera distance, for lower-end machines.
 - Works on a client without the mod (the map just looks flat), and on a dedicated server.
+- Translated into 12 languages (English, Spanish (Spain and Mexico), Portuguese (Brazil), French, German, Italian, Russian, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese).
 
 ## Where to start
 
