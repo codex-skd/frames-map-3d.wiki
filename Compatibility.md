@@ -6,7 +6,7 @@
 
 | Loader | Supported |
 | --- | --- |
-| NeoForge (21.1.259+ on 1.21.1; 26.1.2.78+, 26.2.0.57+ and 26.3.0.26-beta+ on 26.x) | Yes |
+| NeoForge (21.1.259+ on 1.21.1; 26.1.2.78+, 26.2.0.57+ and 26.3.0.115+ on 26.x) | Yes |
 | Forge (52.1.21+ on 1.21.1; 64.1.4+, 65.1.4+ and 66.0.11+ on 26.1.2, 26.2 and 26.3) | Yes |
 | Fabric (Loader 0.19.5+ with Fabric API) | Yes |
 

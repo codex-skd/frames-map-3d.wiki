@@ -11,18 +11,18 @@ Issues: <https://github.com/codex-skd/frames-map-3d/issues>
 
 | Minecraft | Loader | Frames Map 3D | Branch |
 | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.259 | 1.0.16 | `minecraft/1.21.1/neoforge-21.1.259/main` |
-| 1.21.1 | Forge 52.1.21 | 0.0.0-beta.2 | `minecraft/1.21.1/forge-52.1.21/main` |
-| 1.21.1 | Fabric 0.19.5 | 0.0.0-beta.2 | `minecraft/1.21.1/fabric-0.19.5/main` |
-| 26.1.2 | NeoForge 26.1.2.78 | 0.0.0-beta.3 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
-| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.3 | `minecraft/26.1.2/forge-64.1.4/main` |
-| 26.1.2 | Fabric 0.19.5 | 0.0.0-beta.3 | `minecraft/26.1.2/fabric-0.19.5/main` |
-| 26.2 | NeoForge 26.2.0.57 | 0.0.0-beta.2 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 26.2 | Forge 65.1.4 | 0.0.0-beta.2 | `minecraft/26.2/forge-65.1.4/main` |
-| 26.2 | Fabric 0.19.5 | 0.0.0-beta.2 | `minecraft/26.2/fabric-0.19.5/main` |
-| 26.3 | NeoForge 26.3.0.26-beta | 0.0.0-beta.2 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
-| 26.3 | Forge 66.0.11 | 0.0.0-beta.2 | `minecraft/26.3/forge-66.0.11/main` |
-| 26.3 | Fabric 0.19.5 | 0.0.0-beta.2 | `minecraft/26.3/fabric-0.19.5/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.17 | `minecraft/1.21.1/neoforge-21.1.259/production` |
+| 1.21.1 | Forge 52.1.21 | 0.0.0-beta.4 | `minecraft/1.21.1/forge-52.1.21/production` |
+| 1.21.1 | Fabric 0.19.5 | 0.0.0-beta.4 | `minecraft/1.21.1/fabric-0.19.5/production` |
+| 26.1.2 | NeoForge 26.1.2.78 | 0.0.0-beta.4 | `minecraft/26.1.2/neoforge-26.1.2.78/production` |
+| 26.1.2 | Forge 64.1.4 | 0.0.0-beta.5 | `minecraft/26.1.2/forge-64.1.4/production` |
+| 26.1.2 | Fabric 0.19.5 | 0.0.0-beta.5 | `minecraft/26.1.2/fabric-0.19.5/production` |
+| 26.2 | NeoForge 26.2.0.57 | 0.0.0-beta.3 | `minecraft/26.2/neoforge-26.2.0.57/production` |
+| 26.2 | Forge 65.1.4 | 0.0.0-beta.4 | `minecraft/26.2/forge-65.1.4/production` |
+| 26.2 | Fabric 0.19.5 | 0.0.0-beta.4 | `minecraft/26.2/fabric-0.19.5/production` |
+| 26.3 | NeoForge 26.3.0.115 | 0.0.0-beta.3 | `minecraft/26.3/neoforge-26.3.0.115/production` |
+| 26.3 | Forge 66.0.11 | 0.0.0-beta.4 | `minecraft/26.3/forge-66.0.11/production` |
+| 26.3 | Fabric 0.19.5 | 0.0.0-beta.4 | `minecraft/26.3/fabric-0.19.5/production` |
 
 Fabric, Forge and NeoForge are supported on Minecraft 1.21.1, 26.1.2, 26.2 and 26.3. The features and settings are the same on every loader; Fabric also needs Fabric API. Versions marked `0.0.0-beta.x` are beta builds that compile but have not been tested in game yet.
 

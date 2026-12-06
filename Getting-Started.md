@@ -9,7 +9,7 @@
 | 1.21.1 | NeoForge 21.1.259+, Forge 52.1.21+ or Fabric Loader 0.19.5+ (with Fabric API 0.116.17+) | 21 |
 | 26.1.2 | NeoForge 26.1.2.78+, Forge 64.1.4+ or Fabric Loader 0.19.5+ (with Fabric API 0.155.3+) | 25 |
 | 26.2 | NeoForge 26.2.0.57+, Forge 65.1.4+ or Fabric Loader 0.19.5+ (with Fabric API 0.161.0+) | 25 |
-| 26.3 | NeoForge 26.3.0.26-beta+, Forge 66.0.11+ or Fabric Loader 0.19.5+ (with Fabric API 0.161.0+) | 25 |
+| 26.3 | NeoForge 26.3.0.115+, Forge 66.0.11+ or Fabric Loader 0.19.5+ (with Fabric API 0.161.0+) | 25 |
 
 No other mods are required (Fabric needs Fabric API).
 
